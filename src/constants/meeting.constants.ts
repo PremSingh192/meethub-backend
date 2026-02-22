@@ -1,0 +1,26 @@
+export const MEETING_CONSTANTS = {
+  ROOM_CODE_CHARS: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789',
+  MAX_PARTICIPANTS_PER_ROOM: 50,
+  SCREEN_SHARE_LIMIT: 1,
+  SOCKET_EVENTS: {
+    JOIN_ROOM: 'join-room',
+    LEAVE_ROOM: 'leave-room',
+    OFFER: 'offer',
+    ANSWER: 'answer',
+    ICE_CANDIDATE: 'ice-candidate',
+    TOGGLE_VIDEO: 'toggle-video',
+    TOGGLE_AUDIO: 'toggle-audio',
+    SCREEN_SHARE_START: 'screen-share-start',
+    SCREEN_SHARE_STOP: 'screen-share-stop',
+    CHAT_MESSAGE: 'chat-message',
+    USER_JOINED: 'user-joined',
+    USER_LEFT: 'user-left',
+    MEDIA_STATE_CHANGED: 'media-state-changed',
+    SCREEN_SHARE_USER_CHANGED: 'screen-share-user-changed',
+    ERROR: 'error',
+  },
+  PARTICIPANT_ROLES: {
+    HOST: 'host',
+    PARTICIPANT: 'participant',
+  },
+} as const;
